@@ -35,4 +35,8 @@ To run the Sentinal app, you'll need the following:
    ```bash
    git clone https://github.com/your-username/sentinal.git
    cd sentinal
+   ```
 
+## License
+
+The original source code is available under the [MIT License](LICENSE).
